@@ -39,8 +39,10 @@ pip install google-auth-oauthlib google-auth-httplib2 google-api-python-client
 
 ### 3. Configure Google Calendar API
 
+Note: [![For detailed instructions on Google Cloud Authentitication keys - WATCH](https://img.youtube.com)] (https://www.youtube.com/watch?v=lhs_oXO1EHY)
+
 1. Go to [Google Cloud Console](https://console.cloud.google.com/)
-2. Create a new project or select an existing one
+2. Create a new project or select an existing one  
 3. Enable the **Google Calendar API**
 4. Create OAuth 2.0 credentials (Desktop application)
 5. Download the credentials as `credentials.json` and place in your project root
